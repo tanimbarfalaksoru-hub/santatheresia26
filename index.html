@@ -1,0 +1,1782 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rukun Santa Theresia - Paroki Santo Mathias Saumlaki</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #c41e3a;
+            --primary-dark: #8b1528;
+            --primary-light: #e85d7a;
+            --secondary: #d4a574;
+            --gold: #c9a961;
+            --cream: #fef9f3;
+            --white: #ffffff;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-300: #d1d5db;
+            --gray-600: #4b5563;
+            --gray-700: #374151;
+            --gray-800: #1f2937;
+            --gray-900: #111827;
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+            --radius: 12px;
+            --radius-lg: 20px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--cream);
+            color: var(--gray-700);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--gray-800);
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .nav-logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .nav-logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--gray-800);
+            line-height: 1.2;
+        }
+
+        .nav-logo-sub {
+            font-size: 0.75rem;
+            color: var(--gray-600);
+            font-weight: 400;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 20px;
+            text-decoration: none;
+            color: var(--gray-700);
+            font-weight: 500;
+            font-size: 0.95rem;
+            border-radius: var(--radius);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            background: var(--gray-100);
+            color: var(--primary);
+        }
+
+        .nav-link.active {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: var(--white);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .nav-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--gray-700);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://image.qwenlm.ai/public_source/7038f6aa-7ee1-4082-9d4d-eaba18959e67/1456e49b9-9fd7-4b97-a81a-91bea6e86c9d.png') center/cover;
+            opacity: 0.15;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            max-width: 900px;
+            padding: 40px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 10px 24px;
+            border-radius: 50px;
+            color: var(--gold);
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 24px;
+            border: 1px solid rgba(201, 169, 97, 0.3);
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--white);
+            margin-bottom: 16px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 2vw, 1.5rem);
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 32px;
+            font-weight: 300;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .hero-quote {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 32px 48px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            margin: 40px 0;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        .hero-quote-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .hero-quote-author {
+            color: var(--gold);
+            font-size: 1rem;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 32px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(196, 30, 58, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(196, 30, 58, 0.5);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            color: var(--white);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        .scroll-indicator i {
+            color: var(--white);
+            font-size: 2rem;
+            opacity: 0.7;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: var(--white);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 16px;
+            color: var(--gray-800);
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--gray-600);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About Section */
+        .about {
+            background: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .about-card {
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid var(--gray-200);
+        }
+
+        .about-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-light);
+        }
+
+        .about-card-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            color: var(--white);
+            font-size: 2rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-card-title {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: var(--gray-800);
+        }
+
+        .about-card-text {
+            color: var(--gray-600);
+            line-height: 1.7;
+        }
+
+        /* Saint Section */
+        .saint {
+            background: linear-gradient(135deg, var(--cream), #fff5f5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .saint::before {
+            content: '🌹';
+            position: absolute;
+            font-size: 20rem;
+            opacity: 0.03;
+            top: -50px;
+            right: -50px;
+            transform: rotate(15deg);
+        }
+
+        .saint-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .saint-image-wrapper {
+            position: relative;
+        }
+
+        .saint-image {
+            width: 100%;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+            border: 8px solid var(--white);
+        }
+
+        .saint-image-frame {
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: 20px;
+            bottom: 20px;
+            border: 3px solid var(--gold);
+            border-radius: var(--radius-lg);
+            z-index: -1;
+        }
+
+        .saint-content h3 {
+            font-size: 2.5rem;
+            margin-bottom: 24px;
+            color: var(--gray-800);
+        }
+
+        .saint-content p {
+            font-size: 1.1rem;
+            color: var(--gray-600);
+            margin-bottom: 24px;
+            line-height: 1.8;
+        }
+
+        .saint-quote {
+            background: var(--white);
+            padding: 24px 32px;
+            border-radius: var(--radius);
+            border-left: 4px solid var(--primary);
+            margin: 32px 0;
+            box-shadow: var(--shadow);
+        }
+
+        .saint-quote-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-style: italic;
+            color: var(--gray-700);
+            margin-bottom: 8px;
+        }
+
+        .saint-quote-author {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            background: var(--white);
+        }
+
+        .welcome-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .welcome-image {
+            width: 100%;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .welcome-content h3 {
+            font-size: 2.5rem;
+            margin-bottom: 24px;
+        }
+
+        .welcome-content p {
+            font-size: 1.1rem;
+            color: var(--gray-600);
+            margin-bottom: 32px;
+            line-height: 1.8;
+        }
+
+        .welcome-signature {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 24px;
+            background: var(--gray-50);
+            border-radius: var(--radius);
+            margin-top: 32px;
+        }
+
+        .welcome-signature-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary);
+        }
+
+        .welcome-signature-info h4 {
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+        }
+
+        .welcome-signature-info p {
+            font-size: 0.9rem;
+            color: var(--gray-600);
+            margin: 0;
+        }
+
+        /* Schedule Section */
+        .schedule {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: var(--white);
+        }
+
+        .schedule .section-title,
+        .schedule .section-subtitle {
+            color: var(--white);
+        }
+
+        .schedule .section-subtitle {
+            opacity: 0.9;
+        }
+
+        .schedule-filters {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 24px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            color: var(--white);
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .schedule-table-wrapper {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .schedule-table th {
+            background: rgba(196, 30, 58, 0.8);
+            padding: 20px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .schedule-table td {
+            padding: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.95rem;
+        }
+
+        .schedule-table tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .schedule-empty {
+            text-align: center;
+            padding: 60px 20px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .schedule-empty i {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            opacity: 0.5;
+        }
+
+        /* Services Section */
+        .services {
+            background: var(--cream);
+        }
+
+        .services-form-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 48px;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .form-note {
+            background: linear-gradient(135deg, rgba(196, 30, 58, 0.1), rgba(232, 93, 122, 0.1));
+            border: 1px solid var(--primary-light);
+            border-radius: var(--radius);
+            padding: 20px;
+            margin-bottom: 32px;
+        }
+
+        .form-note ul {
+            margin: 0;
+            padding-left: 20px;
+            color: var(--gray-600);
+        }
+
+        .form-note li {
+            margin-bottom: 8px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--gray-700);
+        }
+
+        .form-label .required {
+            color: var(--primary);
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid var(--gray-200);
+            border-radius: var(--radius);
+            font-size: 1rem;
+            font-family: inherit;
+            transition: var(--transition);
+            background: var(--white);
+        }
+
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(196, 30, 58, 0.1);
+        }
+
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: var(--white);
+            border: none;
+            border-radius: var(--radius);
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(196, 30, 58, 0.4);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+            margin-bottom: 60px;
+        }
+
+        .contact-card {
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid var(--gray-200);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-card-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--white);
+            font-size: 1.5rem;
+        }
+
+        .contact-card-title {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            color: var(--gray-800);
+        }
+
+        .contact-card-text {
+            color: var(--gray-600);
+            font-size: 0.95rem;
+        }
+
+        .contact-form-wrapper {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .contact-form-note {
+            text-align: center;
+            color: var(--gray-600);
+            font-size: 0.9rem;
+            margin-top: 16px;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: var(--white);
+            padding: 80px 0 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand {
+            max-width: 400px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .footer-logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .footer-logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .footer-desc {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .footer-quote {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: var(--gold);
+            font-size: 1.1rem;
+        }
+
+        .footer-title {
+            font-size: 1.25rem;
+            margin-bottom: 24px;
+            color: var(--white);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-light);
+            transform: translateX(5px);
+        }
+
+        .footer-contact-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 16px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .footer-contact-item i {
+            color: var(--primary-light);
+            width: 20px;
+        }
+
+        .footer-map {
+            margin-top: 24px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius);
+            text-align: center;
+        }
+
+        .footer-map a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-map a:hover {
+            color: var(--primary-light);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 32px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-5px);
+            }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 1024px) {
+            .saint-container,
+            .welcome-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .saint-image-wrapper {
+                order: -1;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                right: 0;
+                background: var(--white);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: var(--shadow-lg);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .nav-toggle.active span:nth-child(1) {
+                transform: rotate(45deg) translate(5px, 5px);
+            }
+
+            .nav-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .nav-toggle.active span:nth-child(3) {
+                transform: rotate(-45deg) translate(7px, -6px);
+            }
+
+            .hero-content {
+                padding: 20px;
+            }
+
+            .hero-quote {
+                padding: 24px;
+            }
+
+            .hero-quote-text {
+                font-size: 1.2rem;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--white);
+            padding: 20px 28px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-xl);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transform: translateX(150%);
+            transition: var(--transition);
+            z-index: 2000;
+            border-left: 4px solid var(--primary);
+        }
+
+        .toast.show {
+            transform: translateX(0);
+        }
+
+        .toast-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+        }
+
+        .toast-content h4 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .toast-content p {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="nav-logo-icon">🌹</div>
+                <div>
+                    <div class="nav-logo-text">Santa Theresia</div>
+                    <div class="nav-logo-sub">Paroki Santo Mathias Saumlaki</div>
+                </div>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda" class="nav-link active"><i class="fas fa-home"></i> Beranda</a></li>
+                <li><a href="#tentang" class="nav-link"><i class="fas fa-users"></i> Tentang</a></li>
+                <li><a href="#jadwal" class="nav-link"><i class="fas fa-calendar"></i> Jadwal</a></li>
+                <li><a href="#layanan" class="nav-link"><i class="fas fa-clipboard-list"></i> Layanan</a></li>
+                <li><a href="#kontak" class="nav-link"><i class="fas fa-envelope"></i> Kontak</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>🌹</span>
+                <span>Rukun Santa Theresia</span>
+                <span>✨</span>
+            </div>
+            <h1 class="hero-title">Paroki Santo Mathias Saumlaki</h1>
+            <p class="hero-subtitle">Bersama dalam doa, bersatu dalam kasih, melayani dengan hati yang penuh cinta seperti Santa Theresia</p>
+            <div class="hero-quote">
+                <p class="hero-quote-text">"Aku akan menghabiskan surgaku dengan berbuat baik di bumi"</p>
+                <p class="hero-quote-author">- Santa Theresia dari Kanak-kanak Yesus</p>
+            </div>
+            <div class="hero-cta">
+                <a href="#tentang" class="btn btn-primary">
+                    <i class="fas fa-heart"></i>
+                    Tentang Kami
+                </a>
+                <a href="#layanan" class="btn btn-secondary">
+                    <i class="fas fa-hands-helping"></i>
+                    Layanan
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="tentang">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">
+                    <i class="fas fa-users"></i>
+                    Tentang Kami
+                </span>
+                <h2 class="section-title">Keluarga Besar Santa Theresia</h2>
+                <p class="section-subtitle">Kami mengundang Anda untuk bergabung dalam perjalanan iman yang penuh makna, mengikuti jejak langkah Santa Theresia dari Kanak-kanak Yesus</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card animate-on-scroll">
+                    <div class="about-card-icon">
+                        <i class="fas fa-praying-hands"></i>
+                    </div>
+                    <h3 class="about-card-title">Doa Bersama</h3>
+                    <p class="about-card-text">Bergabunglah dalam doa rosario dan ibadah bersama yang memperkuat iman dan persaudaraan kita</p>
+                </div>
+                <div class="about-card animate-on-scroll">
+                    <div class="about-card-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="about-card-title">Pelayanan Kasih</h3>
+                    <p class="about-card-text">Melayani sesama dengan hati yang penuh cinta, menghadirkan kasih Kristus dalam kehidupan sehari-hari</p>
+                </div>
+                <div class="about-card animate-on-scroll">
+                    <div class="about-card-icon">
+                        <i class="fas fa-book-bible"></i>
+                    </div>
+                    <h3 class="about-card-title">Pendalaman Iman</h3>
+                    <p class="about-card-text">Memperdalam pemahaman akan ajaran Kristus melalui sharing dan refleksi bersama komunitas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Saint Section -->
+    <section class="saint">
+        <div class="container">
+            <div class="saint-container">
+                <div class="saint-image-wrapper animate-on-scroll">
+                    <img src="https://image.qwenlm.ai/public_source/7038f6aa-7ee1-4082-9d4d-eaba18959e67/1fe70bb62-be63-49bc-928e-639e78b8f6b8.png" alt="Santa Theresia dari Kanak-kanak Yesus" class="saint-image">
+                    <div class="saint-image-frame"></div>
+                </div>
+                <div class="saint-content animate-on-scroll">
+                    <span class="section-badge">
+                        <i class="fas fa-star"></i>
+                        Teladan Hidup
+                    </span>
+                    <h3>Santa Theresia dari Kanak-kanak Yesus</h3>
+                    <p>Santa Theresia mengajarkan kita tentang "Jalan Kecil" - sebuah spiritualitas yang sederhana namun mendalam, penuh kepercayaan dan penyerahan diri kepada Allah.</p>
+                    <p>Melalui hidupnya yang singkat namun bermakna, beliau menunjukkan bahwa kesucian dapat dicapai melalui tindakan-tindakan kecil yang dilakukan dengan cinta besar.</p>
+                    <div class="saint-quote">
+                        <p class="saint-quote-text">"Aku ingin mencintai Yesus seperti yang belum pernah dicintai sebelumnya"</p>
+                        <p class="saint-quote-author">- Santa Theresia</p>
+                    </div>
+                    <a href="#kontak" class="btn btn-primary">
+                        <i class="fas fa-arrow-right"></i>
+                        Pelajari Lebih Lanjut
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <div class="container">
+            <div class="welcome-container">
+                <div class="welcome-content animate-on-scroll">
+                    <span class="section-badge">
+                        <i class="fas fa-door-open"></i>
+                        Sambutan
+                    </span>
+                    <h3>Selamat Datang di Keluarga Besar Kami</h3>
+                    <p>Syukur kepada Tuhan Yesus Kristus atas rahmat dan kasih-Nya yang senantiasa menyertai perjalanan kita. Dengan penuh sukacita, Rukun Santa Theresia Paroki Santo Mathias Saumlaki menghadirkan website ini sebagai media informasi, komunikasi, dan pelayanan rohani bagi seluruh umat.</p>
+                    <p>Kehadiran laman ini mencerminkan semangat kami untuk terus menumbuhkan iman, mempererat persaudaraan, serta meneladani kehidupan Santa Theresia dalam kesederhanaan dan kasih.</p>
+                    <p>Semoga website ini menjadi sarana yang membawa berkat, menginspirasi, dan memperkuat ikatan iman kita bersama agar senantiasa berakar dalam iman, bertumbuh dalam pengharapan, dan berbuah dalam kasih Kristus.</p>
+                    <div class="welcome-signature">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP0qOGnf8ymLweCfivyQOrk9poUN0RrYX47Ky9vhfEAzFzyUfonSFzzMXoFlaMBP5yBvLC1qkjvYKigvAOwIDZRRqoYMDHd-DxI19ZpjGeiaUaJISKdP4jL7VXg6TasZYdklgpBGDw08H2DbdfhOC7avVmhyphenhyphencWxhGwNjSv2ioOt8R2RanNiYaJwI69Vw23/s320/IMG_20240830_071145_453.jpg" alt="Ketua Rukun" class="welcome-signature-img">
+                        <div class="welcome-signature-info">
+                            <h4>Petrus Paulus Ditilebit</h4>
+                            <p>Ketua Rukun Santa Theresia</p>
+                            <p>Paroki Santo Mathias Saumlaki</p>
+                        </div>
+                    </div>
+                    <div style="margin-top: 24px;">
+                        <a href="https://wa.me/6281234567890?text=Halo%20Bapak%20Petrus,%20saya%20ingin%20bertanya%20tentang%20Rukun%20Santa%20Theresia" class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Hubungi via WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="animate-on-scroll">
+                    <img src="https://image.qwenlm.ai/public_source/7038f6aa-7ee1-4082-9d4d-eaba18959e67/10b2cabc9-a653-45d5-97f7-8ca900c6a627.png" alt="Komunitas Berdoa" class="welcome-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule" id="jadwal">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">
+                    <i class="fas fa-calendar-alt"></i>
+                    Jadwal Ibadah
+                </span>
+                <h2 class="section-title">Jadwal Ibadah Rukun</h2>
+                <p class="section-subtitle">Bergabunglah dengan kami dalam berbagai kegiatan ibadah dan doa bersama Santa Theresia</p>
+            </div>
+            <div class="schedule-filters animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">Semua Kategori</button>
+                <button class="filter-btn" data-filter="rosario">Rosario</button>
+                <button class="filter-btn" data-filter="bulan-maria">Bulan Maria</button>
+                <button class="filter-btn" data-filter="bulan-hati-kudus">Bulan Hati Kudus</button>
+                <button class="filter-btn" data-filter="bulan-kitab-suci">Bulan Kitab Suci</button>
+                <button class="filter-btn" data-filter="pendalaman-app">Pendalaman APP</button>
+                <button class="filter-btn" data-filter="ibadah-mingguan">Ibadah Mingguan</button>
+                <button class="filter-btn" data-filter="misa-rukun">Misa Rukun</button>
+            </div>
+            <div class="schedule-table-wrapper animate-on-scroll">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-calendar"></i> Tanggal</th>
+                            <th><i class="fas fa-clock"></i> Waktu</th>
+                            <th><i class="fas fa-map-marker-alt"></i> Tempat</th>
+                            <th><i class="fas fa-user"></i> Pemimpin</th>
+                            <th><i class="fas fa-tag"></i> Kategori</th>
+                        </tr>
+                    </thead>
+                    <tbody id="scheduleBody">
+                        <tr>
+                            <td colspan="5" class="schedule-empty">
+                                <i class="fas fa-calendar-times"></i>
+                                <p>Memuat jadwal ibadah...</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="layanan">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">
+                    <i class="fas fa-hands-helping"></i>
+                    Formulir Layanan
+                </span>
+                <h2 class="section-title">Formulir Permohonan Layanan</h2>
+                <p class="section-subtitle">Silakan isi formulir berikut untuk kebutuhan pelayanan dan kegiatan Rukun Santa Theresia. Kami siap melayani dengan penuh kasih</p>
+            </div>
+            <div class="services-form-wrapper animate-on-scroll">
+                <div class="form-note">
+                    <strong><i class="fas fa-info-circle"></i> Catatan Penting:</strong>
+                    <ul>
+                        <li>Formulir akan dikirim melalui WhatsApp untuk respons yang lebih cepat</li>
+                        <li>Tim kami akan menghubungi Anda dalam 1x24 jam</li>
+                        <li>Semua layanan diberikan dengan penuh kasih dan tanpa dipungut biaya</li>
+                    </ul>
+                </div>
+                <form id="serviceForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label">Nama Lengkap <span class="required">*</span></label>
+                            <input type="text" class="form-input" id="nama" required placeholder="Masukkan nama lengkap">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Nomor HP / WhatsApp <span class="required">*</span></label>
+                            <input type="tel" class="form-input" id="whatsapp" required placeholder="08xxxxxxxxxx">
+                        </div>
+                        <div class="form-group full">
+                            <label class="form-label">Alamat / Lingkungan <span class="required">*</span></label>
+                            <input type="text" class="form-input" id="alamat" required placeholder="Masukkan alamat lengkap">
+                        </div>
+                        <div class="form-group full">
+                            <label class="form-label">Jenis Layanan <span class="required">*</span></label>
+                            <select class="form-select" id="jenisLayanan" required>
+                                <option value="">Pilih jenis layanan</option>
+                                <option value="Permohonan Doa">🙏 Permohonan Doa</option>
+                                <option value="Kunjungan Keluarga">🏠 Kunjungan Keluarga</option>
+                                <option value="Pendaftaran Sakramen Baptis">📝 Pendaftaran Sakramen Baptis</option>
+                                <option value="Pendaftaran Komuni Pertama">📝 Pendaftaran Komuni Pertama</option>
+                                <option value="Pendaftaran Sakramen Krisma">📝 Pendaftaran Sakramen Krisma</option>
+                                <option value="Pendaftaran Sakramen Perkawinan">📝 Pendaftaran Sakramen Perkawinan</option>
+                                <option value="Pendaftaran Sakramen Pengurapan Orang Sakit">📝 Pendaftaran Sakramen Pengurapan Orang Sakit</option>
+                            </select>
+                        </div>
+                        <div class="form-group full">
+                            <label class="form-label">Pesan atau Keterangan Tambahan</label>
+                            <textarea class="form-textarea" id="pesan" placeholder="Tuliskan pesan atau keterangan tambahan..."></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        <i class="fab fa-whatsapp"></i>
+                        Kirim Formulir
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="kontak">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge">
+                    <i class="fas fa-comments"></i>
+                    Hubungi Kami
+                </span>
+                <h2 class="section-title">Mari Terhubung</h2>
+                <p class="section-subtitle">Kami senang mendengar dari Anda. Jangan ragu untuk menghubungi kami kapan saja. Pintu hati kami selalu terbuka</p>
+            </div>
+            <div class="contact-grid animate-on-scroll">
+                <div class="contact-card">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-church"></i>
+                    </div>
+                    <h3 class="contact-card-title">Alamat Paroki</h3>
+                    <p class="contact-card-text">Paroki Santo Mathias<br>Saumlaki, Maluku Tenggara Barat<br>Indonesia</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="contact-card-title">Telepon</h3>
+                    <p class="contact-card-text">+62 xxx-xxxx-xxxx<br>Hubungi kami untuk informasi lebih lanjut</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="contact-card-title">Email</h3>
+                    <p class="contact-card-text">santatheresiasaumlaki@gmail.com<br>Kirim email untuk pertanyaan detail</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="contact-card-title">Jam Pelayanan</h3>
+                    <p class="contact-card-text">Senin - Jumat: 08:00 - 16:00<br>Sabtu: 08:00 - 12:00<br>Minggu: Setelah Misa</p>
+                </div>
+            </div>
+            <div class="contact-form-wrapper animate-on-scroll">
+                <div class="services-form-wrapper">
+                    <h3 style="text-align: center; margin-bottom: 24px;">
+                        <i class="fas fa-paper-plane"></i> Kirim Pesan
+                    </h3>
+                    <form id="contactForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-input" id="contactNama" placeholder="Nama Anda">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-input" id="contactEmail" placeholder="email@contoh.com">
+                            </div>
+                            <div class="form-group full">
+                                <label class="form-label">Nomor Handphone</label>
+                                <input type="tel" class="form-input" id="contactHp" placeholder="08xxxxxxxxxx">
+                            </div>
+                            <div class="form-group full">
+                                <label class="form-label">Subjek</label>
+                                <input type="text" class="form-input" id="contactSubjek" placeholder="Subjek pesan">
+                            </div>
+                            <div class="form-group full">
+                                <label class="form-label">Pesan</label>
+                                <textarea class="form-textarea" id="contactPesan" placeholder="Tuliskan pesan Anda..."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <i class="fab fa-whatsapp"></i>
+                            Kirim via WhatsApp
+                        </button>
+                        <p class="contact-form-note">
+                            <i class="fas fa-info-circle"></i> Dengan mengirim pesan, Anda akan diarahkan ke WhatsApp untuk melanjutkan percakapan
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">🌹</div>
+                        <div class="footer-logo-text">Rukun Santa Theresia</div>
+                    </div>
+                    <p class="footer-desc">Komunitas iman yang bersatu dalam cinta kasih Kristus, mengikuti teladan Santa Theresia dari Kanak-kanak Yesus dalam "Jalan Kecil" menuju kesucian.</p>
+                    <p class="footer-quote">"Aku akan menghabiskan surgaku dengan berbuat baik di bumi" - Santa Theresia dari Kanak-kanak Yesus</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Navigasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="#beranda"><i class="fas fa-chevron-right"></i> Beranda</a></li>
+                        <li><a href="#tentang"><i class="fas fa-chevron-right"></i> Tentang Kami</a></li>
+                        <li><a href="#jadwal"><i class="fas fa-chevron-right"></i> Jadwal Ibadah</a></li>
+                        <li><a href="#layanan"><i class="fas fa-chevron-right"></i> Layanan</a></li>
+                        <li><a href="#kontak"><i class="fas fa-chevron-right"></i> Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Informasi Kontak</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Paroki Santo Mathias<br>Saumlaki, Maluku Tenggara Barat</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+62 xxx-xxxx-xxxx</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>santatheresiasaumlaki@gmail.com</span>
+                    </div>
+                    <div class="footer-map">
+                        <a href="https://maps.google.com/?q=RUKUN+SANTA+THERESIA+Saumlaki" target="_blank">
+                            <i class="fas fa-map-marked-alt"></i>
+                            Buka di Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Rukun Santa Theresia - Paroki Santo Mathias Saumlaki. Semua hak dilindungi. Dibuat dengan ❤️ untuk kemuliaan Tuhan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <div class="toast-content">
+            <h4>Terima kasih!</h4>
+            <p>Data Anda telah terkirim</p>
+        </div>
+    </div>
+
+    <script>
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Active Nav Link on Scroll
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 100;
+                const sectionId = section.getAttribute('id');
+                const navLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
+                
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    navLinks.forEach(link => link.classList.remove('active'));
+                    if (navLink) navLink.classList.add('active');
+                }
+            });
+        });
+
+        // Scroll Animation
+        const animateElements = document.querySelectorAll('.animate-on-scroll');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        animateElements.forEach(el => observer.observe(el));
+
+        // Schedule Data (Sample)
+        const scheduleData = [
+            { tanggal: '05 Januari 2025', waktu: '18:00 WIB', tempat: 'Gedung Serbaguna', pemimpin: 'Bpk. Petrus Paulus', kategori: 'rosario' },
+            { tanggal: '12 Januari 2025', waktu: '07:00 WIB', tempat: 'Gereja Paroki', pemimpin: 'Rm. Yohanes', kategori: 'misa-rukun' },
+            { tanggal: '15 Januari 2025', waktu: '18:30 WIB', tempat: 'Rumah Ibu Maria', pemimpin: 'Ibu Theresia', kategori: 'rosario' },
+            { tanggal: '20 Januari 2025', waktu: '19:00 WIB', tempat: 'Gedung Serbaguna', pemimpin: 'Bpk. Andreas', kategori: 'pendalaman-app' },
+            { tanggal: '25 Januari 2025', waktu: '17:00 WIB', tempat: 'Gereja Paroki', pemimpin: 'Rm. Yohanes', kategori: 'ibadah-mingguan' }
+        ];
+
+        // Render Schedule
+        function renderSchedule(filter = 'all') {
+            const tbody = document.getElementById('scheduleBody');
+            let filteredData = filter === 'all' ? scheduleData : scheduleData.filter(item => item.kategori === filter);
+            
+            if (filteredData.length === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="5" class="schedule-empty">
+                            <i class="fas fa-calendar-times"></i>
+                            <p>Tidak ada jadwal ibadah untuk kategori yang dipilih.</p>
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            tbody.innerHTML = filteredData.map(item => `
+                <tr>
+                    <td><i class="fas fa-calendar-day" style="color: var(--primary); margin-right: 8px;"></i>${item.tanggal}</td>
+                    <td><i class="fas fa-clock" style="color: var(--gold); margin-right: 8px;"></i>${item.waktu}</td>
+                    <td><i class="fas fa-map-marker-alt" style="color: var(--primary-light); margin-right: 8px;"></i>${item.tempat}</td>
+                    <td><i class="fas fa-user" style="color: var(--secondary); margin-right: 8px;"></i>${item.pemimpin}</td>
+                    <td><span style="background: rgba(196, 30, 58, 0.2); color: var(--primary-light); padding: 4px 12px; border-radius: 20px; font-size: 0.85rem;">${item.kategori.replace('-', ' ').toUpperCase()}</span></td>
+                </tr>
+            `).join('');
+        }
+
+        // Filter Buttons
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderSchedule(btn.dataset.filter);
+            });
+        });
+
+        // Initial Render
+        renderSchedule();
+
+        // Format WhatsApp Message - Service Form
+        function formatServiceMessage(data) {
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('id-ID', { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            });
+            const timeStr = now.toLocaleTimeString('id-ID', { 
+                hour: '2-digit', 
+                minute: '2-digit' 
+            });
+
+            return `*🌹 RUKUN SANTA THERESIA 🌹*
+*Paroki Santo Mathias Saumlaki*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*📋 FORMULIR PERMOHONAN LAYANAN*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+*🗓️ Tanggal:* ${dateStr}
+*⏰ Waktu:* ${timeStr}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*👤 DATA PEMOHON*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+*📛 Nama Lengkap:*
+${data.nama}
+
+*📱 Nomor WhatsApp:*
+${data.whatsapp}
+
+*🏠 Alamat / Lingkungan:*
+${data.alamat}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*🛐 DETAIL LAYANAN*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+*🎯 Jenis Layanan:*
+${data.jenisLayanan}
+
+*💬 Pesan / Keterangan:*
+${data.pesan || '- Tidak ada keterangan tambahan -'}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*ℹ️ CATATAN*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ Formulir ini dikirim melalui website Rukun Santa Theresia
+✓ Tim kami akan menghubungi dalam 1x24 jam
+✓ Semua layanan diberikan dengan penuh kasih
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*"Aku akan menghabiskan surgaku dengan berbuat baik di bumi"*
+- Santa Theresia dari Kanak-kanak Yesus
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🙏 *Terima kasih atas kepercayaan Anda* 🙏`;
+        }
+
+        // Format WhatsApp Message - Contact Form
+        function formatContactMessage(data) {
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('id-ID', { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            });
+            const timeStr = now.toLocaleTimeString('id-ID', { 
+                hour: '2-digit', 
+                minute: '2-digit' 
+            });
+
+            return `*🌹 RUKUN SANTA THERESIA 🌹*
+*Paroki Santo Mathias Saumlaki*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*💬 PESAN KONTAK*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+*🗓️ Tanggal:* ${dateStr}
+*⏰ Waktu:* ${timeStr}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*👤 DATA PENGIRIM*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+*📛 Nama Lengkap:*
+${data.nama || '- Tidak diisi -'}
+
+*✉️ Email:*
+${data.email || '- Tidak diisi -'}
+
+*📱 Nomor Handphone:*
+${data.hp || '- Tidak diisi -'}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*📋 DETAIL PESAN*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+*📌 Subjek:*
+${data.subjek || '- Tidak ada subjek -'}
+
+*💬 Pesan:*
+${data.pesan || '- Tidak ada pesan -'}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*ℹ️ CATATAN*
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ Pesan ini dikirim melalui website Rukun Santa Theresia
+✓ Kami akan merespons secepat mungkin
+✓ "Dalam setiap percakapan, kita berbagi kasih Kristus"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+*"Aku akan menghabiskan surgaku dengan berbuat baik di bumi"*
+- Santa Theresia dari Kanak-kanak Yesus
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🙏 *Terima kasih telah menghubungi kami* 🙏`;
+        }
+
+        // Service Form Submit
+        const serviceForm = document.getElementById('serviceForm');
+        serviceForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const nama = document.getElementById('nama').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            const alamat = document.getElementById('alamat').value;
+            const jenisLayanan = document.getElementById('jenisLayanan').value;
+            const pesan = document.getElementById('pesan').value;
+
+            const message = formatServiceMessage({ nama, whatsapp, alamat, jenisLayanan, pesan });
+            
+            // Open WhatsApp with formatted message
+            window.open(`https://wa.me/6281234567890?text=${encodeURIComponent(message)}`, '_blank');
+            
+            showToast();
+            serviceForm.reset();
+        });
+
+        // Contact Form Submit
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const nama = document.getElementById('contactNama').value;
+            const email = document.getElementById('contactEmail').value;
+            const hp = document.getElementById('contactHp').value;
+            const subjek = document.getElementById('contactSubjek').value;
+            const pesan = document.getElementById('contactPesan').value;
+
+            const message = formatContactMessage({ nama, email, hp, subjek, pesan });
+            
+            // Open WhatsApp with formatted message
+            window.open(`https://wa.me/6281234567890?text=${encodeURIComponent(message)}`, '_blank');
+            
+            showToast();
+            contactForm.reset();
+        });
+
+        // Toast Notification
+        function showToast() {
+            const toast = document.getElementById('toast');
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
